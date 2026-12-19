@@ -1,0 +1,71 @@
+# Passages où les signes . ; ! ? … ne doivent PAS couper la phrase.
+# Dans chaque passage trouvé, ces signes sont protégés (remplacés temporairement par des caractères spéciaux).
+# Les règles sont appliquées dans l'ordre. Une ligne qui commence par # est un commentaire.
+#
+# --- Citations et parenthèses : on ne coupe pas à l'intérieur ---
+# le texte entre guillemets droits (le guillemet ouvrant suit un espace ou le début : "oui". Puis "non". n'est pas protégé)
+(?<!\S)"[^"]*?[.;!?…][^"]*?"(?!\w)
+# le texte entre guillemets anglais
+“[^”]*?[.;!?…][^”]*?”
+# le texte entre guillemets français
+# «[^»]*?[.;!?…][^»]*?»
+# ponctuation juste avant » : on ne coupe pas avant le guillemet fermant.
+# Si une majuscule suit le », la coupure se fait après lui (voir separateursTypo) : « Il ira loin. » Nous...
+# Si une minuscule suit, pas de coupure : « Défiez-vous de ces Marseillaises ! » s'écrie-t-il
+[.!?…]+(?=\s*»)
+# le texte entre apostrophes simples utilisées comme guillemets (pas les apostrophes d'élision : C'est fini. L'homme...)
+(?<!\S)'[^']*?[.;!?…][^']*?'(?!\w)
+# le texte entre parenthèses
+\([^)]*?[.;!?…][^)]*?\)
+# le texte entre accolades
+\{[^}]*?[.;!?…][^}]*?\}
+# le texte entre crochets
+\[[^\]]*?[.;!?…][^\]]*?\]
+#
+# --- Nombres, adresses, fichiers ---
+# le point dans un nombre, exemple 123.5 ou 1.2.3
+\d+(?:\.\d+)+
+# les points de numérotation au tout début d'un paragraphe (1. 2. ...)
+^\s*\d+\.
+# les points dans les adresses emails
+[\w.+-]+@(?:[\w-]+\.)+\w{2,}
+# les points dans les adresses web (le point final de la phrase n'est pas pris)
+(?i)(?:https?://|www\.)[\w.%/?=&#:;+~-]*[\w/=#%~-]
+# les extensions de fichiers isolées : un fichier .pdf 
+(?<=\s)\.(?=(?i:pdf|docx?|odt|txt|xml|html?|csv|xlsx?|jpe?g|png|gif|zip)\b)
+#
+# --- Abréviations ---
+# Principe : le point d'une abréviation ne coupe PAS la phrase,
+# SAUF si le mot suivant commence par une majuscule (« etc. Ensuite » coupe, « etc. et » ne coupe pas).
+# Exception : les titres et quelques abréviations toujours suivies d'un nom propre ne coupent jamais.
+#
+# abréviations à plusieurs points : i.e. e.g. p.ex. n.d.l.r. J.-C. (points intérieurs toujours protégés)
+\b\p{L}(?:\.-?\p{L})+(?=\.)
+# ... et leur point final, sauf si une majuscule suit (« av. J.-C. Puis » coupe)
+(?<=\b\p{L}(?:[.\uE000]-?\p{L})+)\.(?![\s«“"'(\[]*\p{Lu})
+# c.-à-d. (même principe)
+\b(?i:c)\.(?=-à-d\.)
+(?<=-à-d)\.(?![\s«“"'(\[]*\p{Lu})
+# les initiales en majuscule : M. Dupont, J. K. Rowling (jamais de coupure)
+(?<![.\-\uE000])\b\p{Lu}\.
+# titres et civilités (jamais de coupure)
+\b(?:MM|Mme|Mmes|Mlle|Mlles|Mgr|Me|Pr|Prof|Dr|Mr|St|Ste|Sts|Sr|Jr|Gal|Gén|Cdt|Lt)\.
+# abréviations presque toujours suivies d'un nom propre (jamais de coupure) : cf. Dupont, av. J.-C., bd. Voltaire
+\b(?i:cf|av|ap|apr|bd|boul|vs)\.
+# chiffres romains : pas de coupure, sauf si une majuscule suit (« Louis XIV. Il régna » coupe)
+\b(?:II|III|IV|VI|VII|VIII|IX|XI|XII|XIII|XIV|XV|XVI|XVII|XVIII|XIX|XX|XXI|XXX|XL|LX|XC|CC|CCC|CD|DC|CM)\.(?![\s«“"'(\[]*\p{Lu})
+# autres abréviations : pas de coupure, sauf si une majuscule suit
+\b(?i:etc|ex|ibid|cit|op|env|al|id|sup|ftn|i+|pl|pic|lb|sp|gents|ph|pro|co|pt|rd|p|éd|ed|coll|col|vol|réf|ref|tab|tabl|fig|diagr|graph|prof|ass|univ|ill|no|n°|pp|ouvr|paragr|sect|digit|pag|auct|edit|syst|hist|nota|nat|reg|suiv|suppl|tom|act|abd|cap|div|gen|lib|acad|anim|class|clas|comm|ch|chap|art|nb|ps|qq|qqn|qqch|resp|ms|sq|sqq|vv|v|n|s|l|t|f|ff|auj|ann|fasc|hab|inf|masc|fém|sing|tél|contr|dir|ca|sec|vb|ss|fr|min|max|dept|inc|ltd)\.(?![\s«“"'(\[]*\p{Lu})
+# le point après certaines lettres arabes
+\b(آ|أ|إ|ا|ب|ت|ث|ج|ح|خ|د|ذ|ر|ز|س|ش|ص|ض|ط|ظ|ع|غ|ف|ق|ك|ل|م|ن|ه|و|ى|ي)\.
+#
+# --- Ponctuation au milieu d'une phrase ---
+# ! ? … suivis d'une minuscule : « Tu viens ? demanda-t-il. », « Il est parti… sans rien dire. »
+[!?…]+(?=\s+\p{Ll})
+\.{2,}(?=\s+\p{Ll})
+# le point suivi d'un appel de note collé : « fin.12 Suite » (la coupure se fait après le numéro, voir separateursTypo)
+(?<=[^\d\s])\.(?=\d{1,3}\s+\p{Lu})
+# le point suivi de l'un des signes suivants
+\.+[;,!?]
+# les minuscules suivies de minuscules
+#[a-z] ?\. ?[a-z]			à tester !!!

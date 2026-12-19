@@ -1,0 +1,4 @@
+# 4. Double négation — une regex par ligne ; après le TAB : type | effet | direction | portée | exemple | source | remarque
+(pas|non|jamais) sans 	Négation de négation | annule | avant la cible | 0 mot | n'est pas sans danger | Atelier L44
+(pas|nullement) in	Négation de négation | annule | avant la cible | 0 mot | pas inutile | ajout Claude | proposition à valider
+pas (faux|impossible)	Négation de négation | annule | avant la cible | 0 mot | ce n'est pas faux | ajout Claude | proposition à valider

@@ -1,0 +1,9 @@
+Ontologie.Pos_Appreciation;\b(?:admirables?|remarquables?|exquis(?:e|es)?|réussie?s?)\b
+Ontologie.Pos_Beaute;\b(?:beaux|belles?|beau)\b
+Ontologie.Pos_Habilite;\b(?:talent|virtuosité|précision)\b
+Ontologie.Pos_Plaire;\b(?:plaisir|plaît|charme)\b
+Ontologie.Pos_Courage;\baudace\b
+Ontologie.Neg_Deplaire;\bdéplaî?t\b
+Ontologie.Neg_Mediocrite;\b(?:inégale?s?|médiocres?|facilités?)\b
+Ontologie.Neg_Ennui;\b(?:longues?|ennuyeu(?:x|se|ses))\b;non
+Ontologie.Neg_Doute;\bdoutes?\b

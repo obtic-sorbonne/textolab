@@ -1,0 +1,34 @@
+# 2. Coupe-portée — une regex par ligne ; après le TAB : type | effet | direction | portée | exemple | source | remarque
+[,;:]	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140 | ponctuation (virgule ajoutée par Claude)
+[“"«(]|<<	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140 | ouverture de citation ou de parenthèse
+[-–—]	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140 | tiret
+\bmais\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bet\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bou\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bsi\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bpuis\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bensuite\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\betc\.	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bdonc\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bcar\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\btandis\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bpourtant\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bcependant\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bnéanmoins\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bpar contre\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bqui\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bdont\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bquand\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\bde même\b	Connecteur / ponctuation | arrête la portée | entre déclencheur et cible | — |  | Atelier L140
+\balors que\b	Connecteur d'opposition | arrête la portée | entre déclencheur et cible | — |  | argumentation L12, L38
+\bau contraire\b	Connecteur d'opposition | arrête la portée | entre déclencheur et cible | — |  | argumentation L12, L38
+\ben revanche\b	Connecteur d'opposition | arrête la portée | entre déclencheur et cible | — |  | argumentation L12, L38
+\btoutefois\b	Connecteur d'opposition | arrête la portée | entre déclencheur et cible | — |  | argumentation L12, L38
+\bor\b	Connecteur d'opposition | arrête la portée | entre déclencheur et cible | — |  | argumentation L12, L38
+\bbien que\b	Connecteur d'opposition | arrête la portée | entre déclencheur et cible | — |  | argumentation L12, L38
+\bquoique\b	Connecteur d'opposition | arrête la portée | entre déclencheur et cible | — |  | argumentation L12, L38
+\bmalgré\b	Connecteur d'opposition | arrête la portée | entre déclencheur et cible | — |  | argumentation L12, L38
+\ben dépit de\b	Connecteur d'opposition | arrête la portée | entre déclencheur et cible | — |  | argumentation L12, L38
+\bsauf\b	Connecteur d'opposition | arrête la portée | entre déclencheur et cible | — |  | argumentation L12, L38
+\bhormis\b	Connecteur d'opposition | arrête la portée | entre déclencheur et cible | — |  | argumentation L12, L38
+\bexcepté\b	Connecteur d'opposition | arrête la portée | entre déclencheur et cible | — |  | argumentation L12, L38

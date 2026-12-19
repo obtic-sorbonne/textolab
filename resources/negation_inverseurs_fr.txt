@@ -1,0 +1,9 @@
+# 3. Inverseurs — une regex par ligne ; après le TAB : type | effet | direction | portée | exemple | source | remarque
+diminu([^\s]+)?	Verbe de diminution / fin | inverse | après la cible | 2 mots au plus | l'inflation diminue | Réflexions N18 | la cible est en général le sujet du verbe
+dispar([^\s]+)?	Verbe de diminution / fin | inverse | après la cible | 2 mots au plus | le bonheur disparaît | Réflexions N19 | la cible est en général le sujet du verbe
+(meurt|meurent|mourir|mort(e)?(s)?)	Verbe de diminution / fin | inverse | après la cible | 2 mots au plus | l'amour meurt | Réflexions N20 | la cible est en général le sujet du verbe
+(c('|’)est |c('|’)était )?fini(e)?(s)? (la|le|les)	Verbe de diminution / fin | inverse | après la cible | 2 mots au plus | c'est fini la paix | Réflexions N21 | la cible est en général le sujet du verbe
+(baiss|recul|cess|s('|’)effondr|s('|’)éteign|s('|’)étei)([^\s]+)?	Verbe de diminution / fin | inverse | après la cible | 2 mots au plus | la confiance baisse | ajout Claude | proposition à valider
+augment([^\s]+)?	Verbe de hausse / début | intensifie | après la cible | 2 mots au plus | la peur augmente | Réflexions N22 | « intensité dans l'autre sens » : à rattacher plutôt à Intensite
+na(î|i)t([^\s]+)?|naissance	Verbe de hausse / début | intensifie | après la cible | 2 mots au plus | naît l'espoir | Réflexions N22 | « intensité dans l'autre sens » : à rattacher plutôt à Intensite
+commenc([^\s]+)?	Verbe de hausse / début | intensifie | après la cible | 2 mots au plus | la colère commence | Réflexions N22 | « intensité dans l'autre sens » : à rattacher plutôt à Intensite

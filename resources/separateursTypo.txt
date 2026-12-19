@@ -1,0 +1,13 @@
+#ce fichier contient les separateurs typographiques pris en considération.
+#ca veut dire que les separateurs actuellement sont: point, point interrogation, point virgule, point exclamation, points de suspension
+[.?;!…](?![.·?;!…()\[\]{}§$])
+#le point médian ne coupe que s'il est suivi d'un espace (pour ne pas couper l'écriture inclusive : étudiant·e·s)
+·(?=\s|$)
+[؟؛](?![؟؛()\[\]{}§$])
+#une citation qui se termine par une fin de phrase, suivie d'une majuscule : on coupe après le guillemet fermant
+#exemple : Il a dit : « Je reste. » Puis il est parti.   (\uE000-\uE004 = . ; ! ? … protégés à l'intérieur de la citation)
+(?<=[.!?…\uE000\uE002\uE003\uE004]\s?[»”"])(?=\s+\p{Lu})
+#appel de note collé au point : « fin.12 Suite » -> on coupe après le numéro
+(?<=[^\d\s][.\uE000]\d{1,3})(?=\s+\p{Lu})
+#les majuscules après les guillemets et parenthèses fermantes
+#(»|”|\)|\])(?= ?[A-ZÂÊÎÔÛÄËÏÖÜÀÇÉÈŒÙ—-])	# je désactive car parfois il s'agit d une numérotation comme (3) Partie 1

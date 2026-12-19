@@ -1,0 +1,41 @@
+# 1. Déclencheurs — une regex par ligne ; après le TAB : type | effet | direction | portée | exemple | source | remarque
+ne 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | il ne l'a pas accusé | Atelier L40, L42, L136 ; col. G
+n(’|')	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | il n'est pas coupable | Atelier L40, L42, L136 ; col. G
+n(’|')en 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | il n'en est pas fier | Atelier L40, L42, L136 ; col. G
+n(’|')y 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | il n'y croit pas | Atelier L40, L42, L136 ; col. G
+pas 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | pas coupable | Atelier L40, L42, L136 ; col. G
+plus 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | plus jamais fier | Atelier L40, L42, L136 ; col. G
+point 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | point coupable | Atelier L40, L42, L136 ; col. G
+jamais 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | jamais accusé | Atelier L40, L42, L136 ; col. G
+rien 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | rien d'inquiétant | Atelier L40, L42, L136 ; col. G
+aucun(e)? 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | aucune crainte | Atelier L40, L42, L136 ; col. G
+aucunement 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | aucunement inquiet | Atelier L40, L42, L136 ; col. G
+nullement 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | nullement fâché | Atelier L40, L42, L136 ; col. G
+nul(le)? 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | nulle crainte | Atelier L40, L42, L136 ; col. G
+guère 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | guère rassuré | Atelier L40, L42, L136 ; col. G
+ni 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | ni triste ni gai | Atelier L40, L136 ; col. G
+sans 	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | sans crainte | Atelier L40, L42, L136 ; col. G
+sans-	Négation syntaxique | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | sans-gêne | Atelier L40, L136 ; col. G
+absence 	Négation lexicale / privation | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | absence de remords | Atelier L40, L136 ; col. G
+manqu([^\s]+)?\b 	Négation lexicale / privation | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | manque de courage | Atelier L40, L136 ; col. G
+à bout 	Négation lexicale / privation | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | à bout de patience | Atelier L40, L136 ; col. G
+loin 	Négation lexicale / privation | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | loin d'être idiot | Atelier L40, L136 ; col. G
+impossible 	Négation lexicale / privation | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | impossible de se réjouir | Atelier L40, L136 ; col. G
+pas possible 	Négation lexicale / privation | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | pas possible de se réjouir | Atelier L40, L136 ; col. G
+faux 	Négation lexicale / privation | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | faux espoir | Atelier L40, L136 ; col. G
+fausse(s)? 	Négation lexicale / privation | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | fausse joie | Atelier L40, L136 ; col. G
+anti 	Négation lexicale / privation | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | anti corruption | Atelier L40, L136 ; col. G
+anti-	Négation lexicale / privation | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | anti-racisme | Atelier L40, L136 ; col. G
+évit([^\s]+)?\b 	Empêchement / évitement / refus | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | éviter de mentir | Atelier L40, L136 ; col. G
+refus([^\s]+)? 	Empêchement / évitement / refus | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | refuse de céder | Atelier L40, L136 ; col. G
+interdi([^\s]+)? 	Empêchement / évitement / refus | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | interdit de fumer | Atelier L40, L136 ; col. G
+pas autorisé(e)?(s)? 	Empêchement / évitement / refus | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | pas autorisé à voter | Atelier L40, L136 ; col. G
+empêch([^\s]+)? d(e |’|')	Empêchement / évitement / refus | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | empêcher de nuire | Atelier L40, L136 ; col. G
+absten([^\s]+)? d(e |’|')	Empêchement / évitement / refus | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | s'abstenir de critiquer | Atelier L40, L136 ; col. G
+(se|se sont|s(’|')est|s(’|')était) gard([^\s]+)? d(e |’|')	Empêchement / évitement / refus | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | se garder de juger | Atelier L40, L136 ; col. G | Atelier L136 a aussi « gard([^\s]+)? d(e |’|') » sans pronom
+méfi([^\s]+)? d(e |’|')	Empêchement / évitement / refus | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | se méfier de croire | Atelier L40, L136 ; col. G
+dur 	Difficulté | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | dur de se réjouir | Atelier L40, L136 ; col. G
+diffic([^\s]+)? 	Difficulté | inverse | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | difficile / difficilement accepter | Atelier L157 | remplace « difficile » (ta note Atelier L157)
+peu 	Atténuation | atténue | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | peu convaincant | Atelier L136 | à traiter comme atténuation plutôt que négation complète
+mal 	Atténuation | atténue | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | mal intentionné | Atelier L136 | à traiter comme atténuation plutôt que négation complète
+moins 	Atténuation | atténue | avant la cible | 1 mot intercalé au plus (\S{1,18} )? | moins heureux | Atelier L136 | à traiter comme atténuation plutôt que négation complète
